@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ANSHUHUH/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/ANSHUHUH/Leetcode/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/ANSHUHUH/Leetcode/tree/master/0189-rotate-array) |
+| [0704-binary-search](https://github.com/ANSHUHUH/Leetcode/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -78,4 +79,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ANSHUHUH/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/ANSHUHUH/Leetcode/tree/master/0035-search-insert-position) |
+| [0704-binary-search](https://github.com/ANSHUHUH/Leetcode/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
